@@ -1,0 +1,13 @@
+# Environment variables and secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local invoice uploads (keep folder placeholder only)
+backend/uploads/*
+!backend/uploads/.gitkeep

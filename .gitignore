@@ -11,3 +11,14 @@ __pycache__/
 # Local invoice uploads (keep folder placeholder only)
 backend/uploads/*
 !backend/uploads/.gitkeep
+
+# Local SQLite databases & test caches
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+
+# Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local

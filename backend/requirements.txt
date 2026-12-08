@@ -1,3 +1,39 @@
-fastapi
-uvicorn
-pydantic-settings
+# ==============================================================================
+# InvoMind Backend - Python Dependencies (All Phases 1-15)
+# Install on Windows (pure-Python SQLAlchemy avoids Windows Application Control DLL blocks):
+#   $env:DISABLE_SQLALCHEMY_CEXT='1'
+#   .\.venv\Scripts\python.exe -m pip install -r requirements.txt --no-binary sqlalchemy
+# ==============================================================================
+
+# --- Core Backend (Phases 1-2) ---
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic-settings==2.16.3
+sqlalchemy>=2.0,<2.1
+alembic==1.20.1
+pg8000==1.31.8
+
+# --- Authentication & Security (Phase 3) ---
+pyjwt==2.15.1
+argon2-cffi==25.1.0
+email-validator==2.4.0
+python-multipart==0.0.34
+
+# --- PDF, Image Preprocessing & OCR (Phases 4-5) ---
+pymupdf==2.2
+pypdf==7.3.1
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+pytesseract==0.3.13
+
+# --- Agentic AI & Orchestration (Phase 8) ---
+langgraph==1.2.25
+langchain-core==1.9.2
+
+# --- Background Processing (Phase 12) ---
+celery==5.7.0
+redis==8.2.0
+
+# --- Testing & HTTP Client ---
+pytest==9.2.0
+httpx==0.29.0
